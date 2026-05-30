@@ -1,1 +1,2 @@
-# Lidar-Sens-rl-Otonom-Ara-Sim-lasyonu
+# Lidar-Sensörlü-Otonom-Araç Simülasyonu
+Robotik (Dr.Ogr.Hasan Serdar)
